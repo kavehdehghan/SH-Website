@@ -4236,6 +4236,29 @@ body.home-page .brand-pathway-link span {
   margin: 0;
 }
 
+@media (min-width: 992px) {
+  .bm-hero__inner {
+    grid-template-rows: auto auto auto auto auto;
+    row-gap: 1.25rem;
+    min-height: 0;
+  }
+  .bm-hero__copy { display: contents; }
+  .bm-hero-brand { grid-column: 1; grid-row: 1; margin-bottom: 0; }
+  .bm-hero__copy > .bm-kicker { grid-column: 1; grid-row: 2; margin-bottom: 0; }
+  .bm-hero h1 { grid-column: 1; grid-row: 3; margin: 0; align-self: start; }
+  .bm-hero__copy > p { grid-column: 1; grid-row: 4; }
+  .bm-hero__actions { grid-column: 1; grid-row: 5; margin-top: 0.75rem; align-self: start; }
+  .bm-health-record {
+    grid-column: 2;
+    grid-row: 2 / span 4;
+    align-self: start;
+    justify-self: center;
+    margin-top: 0;
+    max-width: 28rem;
+    width: 100%;
+  }
+}
+
 .bm-record-steps {
   display: grid;
   gap: 1.2rem;
