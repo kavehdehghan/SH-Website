@@ -4078,6 +4078,27 @@ body.home-page .brand-pathway-link span {
   padding: clamp(4.5rem, 7vw, 7rem) max(1.25rem, calc((100vw - 1180px) / 2));
 }
 
+.bm-film {
+  background: #f3f8fb;
+  color: #071d3b;
+}
+
+.bm-film .bm-kicker { color: #0c6987; }
+.bm-film .bm-section-head { max-width: 960px; margin-bottom: 1.75rem; }
+.bm-film .bm-section-head h2 { color: #071d3b; }
+.bm-film__figure { max-width: 960px; margin: 0 auto; }
+.bm-film__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #071d3b;
+  border-radius: 8px;
+}
+.bm-film__video:focus-visible { outline: 3px solid #0c6987; outline-offset: 4px; }
+.bm-film__figure figcaption { margin-top: 0.75rem; color: #53677d; font-size: 0.875rem; }
+
 .bm-kicker {
   color: var(--bm-cyan-300);
   display: block;
